@@ -30,6 +30,7 @@ jobs:
       - run: python scripts/shadow_report.py   # running v2 vs v1 on finished logged games (watching only)
       - run: python -m pytest -q tests/test_qb_leakage.py tests/test_qb_context.py
       - name: Commit data changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,3 +38,13 @@ jobs:
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "QB data refresh $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      # Vercel doesn't deploy commits authored by github-actions[bot], so ask for a deploy
+      # of main explicitly. VERCEL_DEPLOY_HOOK = Vercel project > Settings > Git > Deploy Hooks.
+      - name: Deploy to Vercel
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK not set; skipping deploy"; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "deploy requested"
