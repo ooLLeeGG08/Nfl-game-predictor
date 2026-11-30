@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T22:13:58.543576+00:00",
+ "built_at": "2026-11-30T03:15:04.849453+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -1518,7 +1518,7 @@
    "report_as_of": "2026-11-29T21:32:46.394768+00:00",
    "depth_as_of": "2026-11-29T07:01:16+00:00",
    "qb_rating_diff": -0.0657,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.727866,
@@ -1773,8 +1773,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.729886,
-   "p_v2": 0.736907
+   "p_v1": 0.751587,
+   "p_v2": 0.752829
   },
   "2026_13_SF_NYG": {
    "week": 13,
@@ -1809,8 +1809,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.38154,
-   "p_v2": 0.294089
+   "p_v1": 0.368639,
+   "p_v2": 0.285133
   },
   "2026_13_WAS_TEN": {
    "week": 13,
@@ -1845,8 +1845,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.327936,
-   "p_v2": 0.282994
+   "p_v1": 0.295578,
+   "p_v2": 0.263819
   },
   "2026_13_MIA_DEN": {
    "week": 13,
@@ -1917,8 +1917,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.464462,
-   "p_v2": 0.456633
+   "p_v1": 0.450157,
+   "p_v2": 0.442917
   },
   "2026_13_BUF_NE": {
    "week": 13,
@@ -1953,8 +1953,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.257097,
-   "p_v2": 0.208418
+   "p_v1": 0.281645,
+   "p_v2": 0.226589
   },
   "2026_13_CAR_MIN": {
    "week": 13,
@@ -2061,8 +2061,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.767188,
-   "p_v2": 0.692826
+   "p_v1": 0.747279,
+   "p_v2": 0.683417
   },
   "2026_14_MIN_NE": {
    "week": 14,
@@ -2097,8 +2097,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.497082,
-   "p_v2": 0.440501
+   "p_v1": 0.528251,
+   "p_v2": 0.466969
   },
   "2026_14_ATL_CLE": {
    "week": 14,
@@ -2241,8 +2241,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.470902,
-   "p_v2": 0.522426
+   "p_v1": 0.508596,
+   "p_v2": 0.546445
   },
   "2026_14_IND_PHI": {
    "week": 14,
@@ -2421,8 +2421,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.63591,
-   "p_v2": 0.607068
+   "p_v1": 0.661661,
+   "p_v2": 0.626869
   },
   "2026_14_KC_CIN": {
    "week": 14,
@@ -2493,8 +2493,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.557038,
-   "p_v2": 0.618558
+   "p_v1": 0.570573,
+   "p_v2": 0.628776
   },
   "2026_14_NYG_SEA": {
    "week": 14,
@@ -2529,8 +2529,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.723245,
-   "p_v2": 0.726261
+   "p_v1": 0.701044,
+   "p_v2": 0.717458
   },
   "2026_14_BUF_GB": {
    "week": 14,
@@ -2637,8 +2637,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.198033,
-   "p_v2": 0.188364
+   "p_v1": 0.172684,
+   "p_v2": 0.169664
   },
   "2026_15_SEA_PHI": {
    "week": 15,
@@ -2673,8 +2673,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.280773,
-   "p_v2": 0.315232
+   "p_v1": 0.303161,
+   "p_v2": 0.324772
   },
   "2026_15_CHI_BUF": {
    "week": 15,
@@ -2745,8 +2745,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.680941,
-   "p_v2": 0.703663
+   "p_v1": 0.712798,
+   "p_v2": 0.723393
   },
   "2026_15_BAL_PIT": {
    "week": 15,
@@ -3033,8 +3033,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.594101,
-   "p_v2": 0.552697
+   "p_v1": 0.580129,
+   "p_v2": 0.538957
   },
   "2026_15_DAL_LA": {
    "week": 15,
@@ -3177,8 +3177,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.678204,
-   "p_v2": 0.750511
+   "p_v1": 0.650385,
+   "p_v2": 0.729981
   },
   "2026_16_HOU_PHI": {
    "week": 16,
@@ -3321,8 +3321,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.549161,
-   "p_v2": 0.519417
+   "p_v1": 0.52222,
+   "p_v2": 0.508464
   },
   "2026_16_ARI_NO": {
    "week": 16,
@@ -3357,8 +3357,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.667076,
-   "p_v2": 0.660781
+   "p_v1": 0.679752,
+   "p_v2": 0.673093
   },
   "2026_16_CAR_PIT": {
    "week": 16,
@@ -3501,8 +3501,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.507324,
-   "p_v2": 0.458807
+   "p_v1": 0.535527,
+   "p_v2": 0.479675
   },
   "2026_16_NE_NYJ": {
    "week": 16,
@@ -3537,8 +3537,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.374388,
-   "p_v2": 0.449723
+   "p_v1": 0.345645,
+   "p_v2": 0.423455
   },
   "2026_16_TB_ATL": {
    "week": 16,
@@ -3609,8 +3609,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.710591,
-   "p_v2": 0.648863
+   "p_v1": 0.678599,
+   "p_v2": 0.626562
   },
   "2026_16_TEN_LV": {
    "week": 16,
@@ -3681,8 +3681,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.457801,
-   "p_v2": 0.447241
+   "p_v1": 0.444174,
+   "p_v2": 0.436504
   },
   "2026_16_JAX_DAL": {
    "week": 16,
@@ -3861,8 +3861,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.451123,
-   "p_v2": 0.407682
+   "p_v1": 0.482173,
+   "p_v2": 0.433707
   },
   "2026_17_IND_CLE": {
    "week": 17,
@@ -3933,8 +3933,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.240294,
-   "p_v2": 0.25057
+   "p_v1": 0.220266,
+   "p_v2": 0.235165
   },
   "2026_17_LA_TB": {
    "week": 17,
@@ -4149,8 +4149,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.297508,
-   "p_v2": 0.330168
+   "p_v1": 0.320637,
+   "p_v2": 0.339936
   },
   "2026_17_WAS_JAX": {
    "week": 17,
@@ -4185,8 +4185,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.790904,
-   "p_v2": 0.745391
+   "p_v1": 0.764853,
+   "p_v2": 0.726638
   },
   "2026_17_LV_ARI": {
    "week": 17,
@@ -4221,8 +4221,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.532413,
-   "p_v2": 0.506443
+   "p_v1": 0.51804,
+   "p_v2": 0.492587
   },
   "2026_17_DET_CHI": {
    "week": 17,
@@ -4293,8 +4293,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.842533,
-   "p_v2": 0.859203
+   "p_v1": 0.849698,
+   "p_v2": 0.864388
   },
   "2026_17_HOU_GB": {
    "week": 17,
@@ -4473,8 +4473,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.556744,
-   "p_v2": 0.557358
+   "p_v1": 0.593601,
+   "p_v2": 0.581029
   },
   "2026_18_DET_GB": {
    "week": 18,
@@ -4581,8 +4581,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.82174,
-   "p_v2": 0.792815
+   "p_v1": 0.837702,
+   "p_v2": 0.806243
   },
   "2026_18_LV_KC": {
    "week": 18,
@@ -4653,8 +4653,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.780778,
-   "p_v2": 0.752752
+   "p_v1": 0.80139,
+   "p_v2": 0.772091
   },
   "2026_18_NYJ_BUF": {
    "week": 18,
@@ -4797,8 +4797,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.562741,
-   "p_v2": 0.601292
+   "p_v1": 0.589195,
+   "p_v2": 0.611755
   },
   "2026_18_SF_ARI": {
    "week": 18,
@@ -4833,8 +4833,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.166441,
-   "p_v2": 0.148246
+   "p_v1": 0.151388,
+   "p_v2": 0.136179
   },
   "2026_18_TB_NO": {
    "week": 18,
