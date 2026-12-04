@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04T10:59:05.808357+00:00",
+ "built_at": "2026-12-04T21:46:58.245905+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -3010,7 +3010,7 @@
     "status": null,
     "rating": -0.0459,
     "plays_prior": 24,
-    "career_starts": 1,
+    "career_starts": 0,
     "usual_starter": "00-0026300",
     "replaces": null,
     "depth_as_of": "2026-12-04T07:01:00+00:00"
@@ -3346,7 +3346,7 @@
     "status": null,
     "rating": -0.0459,
     "plays_prior": 24,
-    "career_starts": 1,
+    "career_starts": 0,
     "usual_starter": "00-0026300",
     "replaces": null,
     "depth_as_of": "2026-12-04T07:01:00+00:00"
@@ -4198,7 +4198,7 @@
     "status": null,
     "rating": -0.0459,
     "plays_prior": 24,
-    "career_starts": 1,
+    "career_starts": 0,
     "usual_starter": "00-0026300",
     "replaces": null,
     "depth_as_of": "2026-12-04T07:01:00+00:00"
@@ -4810,7 +4810,7 @@
     "status": null,
     "rating": -0.0459,
     "plays_prior": 24,
-    "career_starts": 1,
+    "career_starts": 0,
     "usual_starter": "00-0026300",
     "replaces": null,
     "depth_as_of": "2026-12-04T07:01:00+00:00"
