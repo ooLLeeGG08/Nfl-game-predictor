@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T09:45:08.171143+00:00",
+ "built_at": "2026-12-16T21:59:43.291364+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -2635,7 +2635,7 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.1742,
    "frozen": false,
@@ -2671,7 +2671,7 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.0875,
    "frozen": false,
@@ -2707,7 +2707,7 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.1699,
    "frozen": false,
@@ -2743,12 +2743,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.175,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.70846,
    "p_v2": 0.768575
   },
@@ -2779,12 +2779,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.024,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.681191,
    "p_v2": 0.700723
   },
@@ -2815,12 +2815,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.1477,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.460139,
    "p_v2": 0.414366
   },
@@ -2851,12 +2851,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.0121,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.506398,
    "p_v2": 0.518621
   },
@@ -2887,12 +2887,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.0563,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.415188,
    "p_v2": 0.423361
   },
@@ -2923,12 +2923,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.0442,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.396568,
    "p_v2": 0.420742
   },
@@ -2959,12 +2959,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.2433,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.828934,
    "p_v2": 0.858916
   },
@@ -2995,12 +2995,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.1616,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.669366,
    "p_v2": 0.744648
   },
@@ -3031,12 +3031,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.0331,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.601398,
    "p_v2": 0.58079
   },
@@ -3067,12 +3067,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.0232,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.699412,
    "p_v2": 0.679639
   },
@@ -3103,12 +3103,12 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.0698,
    "frozen": false,
    "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "reason": "depth chart is more than 4 days older than kickoff",
    "p_v1": 0.221036,
    "p_v2": 0.260823
   },
@@ -3139,7 +3139,7 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": -0.1312,
    "frozen": false,
@@ -3175,7 +3175,7 @@
     "replaces": null,
     "depth_as_of": "2026-12-16T07:01:10+00:00"
    },
-   "report_as_of": "2026-12-16T09:45:07.205519+00:00",
+   "report_as_of": "2026-12-16T21:59:42.487776+00:00",
    "depth_as_of": "2026-12-16T07:01:10+00:00",
    "qb_rating_diff": 0.1843,
    "frozen": false,
