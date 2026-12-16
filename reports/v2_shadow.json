@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T06:52:58.505466+00:00",
+  "generated_at": "2026-12-16T09:45:21.172821+00:00",
   "season": 2026,
   "status": "interim (watching only; the decision is made at the end of the season)",
-  "games_logged": 72,
+  "games_logged": 75,
   "games_scored": 72,
   "log_likelihood": {
     "v1": -42.30326388404101,
@@ -15,7 +15,7 @@
   },
   "brier": {
     "v1": 0.2038416678648889,
-    "v2": 0.20284836885756943
+    "v2": 0.2028483688575694
   },
   "accuracy": {
     "v1": 0.6388888888888888,
@@ -24,8 +24,8 @@
   "v2_minus_v1_log_loss": {
     "mean": -0.001027948696416746,
     "ci95": [
-      -0.026385201125803726,
-      0.02475783403595768
+      -0.025954445740564887,
+      0.024410163930893677
     ],
     "n": 72,
     "excludes_0": false
