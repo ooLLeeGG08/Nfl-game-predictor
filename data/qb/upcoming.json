@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T18:47:56.375367+00:00",
+ "built_at": "2026-12-18T01:18:50.948789+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -2638,7 +2638,7 @@
    "report_as_of": "2026-12-17T18:47:55.691048+00:00",
    "depth_as_of": "2026-12-17T17:01:04+00:00",
    "qb_rating_diff": -0.1742,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.200436,
@@ -3770,7 +3770,7 @@
     "status": null,
     "rating": 0.1513,
     "plays_prior": 1577,
-    "career_starts": 98,
+    "career_starts": 99,
     "usual_starter": "00-0036442",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3782,7 +3782,7 @@
     "status": null,
     "rating": -0.0093,
     "plays_prior": 1269,
-    "career_starts": 77,
+    "career_starts": 78,
     "usual_starter": "00-0033119",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3806,7 +3806,7 @@
     "status": null,
     "rating": -0.0861,
     "plays_prior": 200,
-    "career_starts": 6,
+    "career_starts": 7,
     "usual_starter": "00-0040014",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3818,7 +3818,7 @@
     "status": null,
     "rating": 0.2077,
     "plays_prior": 1930,
-    "career_starts": 153,
+    "career_starts": 154,
     "usual_starter": "00-0034857",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3842,7 +3842,7 @@
     "status": null,
     "rating": -0.0522,
     "plays_prior": 201,
-    "career_starts": 14,
+    "career_starts": 15,
     "usual_starter": "00-0038476",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3854,7 +3854,7 @@
     "status": null,
     "rating": 0.0619,
     "plays_prior": 1982,
-    "career_starts": 50,
+    "career_starts": 51,
     "usual_starter": "00-0039732",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3878,7 +3878,7 @@
     "status": null,
     "rating": -0.0502,
     "plays_prior": 378,
-    "career_starts": 11,
+    "career_starts": 12,
     "usual_starter": "00-0040668",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3890,7 +3890,7 @@
     "status": null,
     "rating": -0.0079,
     "plays_prior": 458,
-    "career_starts": 13,
+    "career_starts": 14,
     "usual_starter": "00-0039164",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3914,7 +3914,7 @@
     "status": null,
     "rating": 0.0238,
     "plays_prior": 1779,
-    "career_starts": 111,
+    "career_starts": 112,
     "usual_starter": "00-0036355",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3926,7 +3926,7 @@
     "status": null,
     "rating": 0.1321,
     "plays_prior": 1887,
-    "career_starts": 161,
+    "career_starts": 162,
     "usual_starter": "00-0033873",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3950,7 +3950,7 @@
     "status": null,
     "rating": 0.0829,
     "plays_prior": 1691,
-    "career_starts": 136,
+    "career_starts": 137,
     "usual_starter": "00-0034855",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3962,7 +3962,7 @@
     "status": null,
     "rating": 0.0943,
     "plays_prior": 1932,
-    "career_starts": 266,
+    "career_starts": 267,
     "usual_starter": "00-0026498",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3986,7 +3986,7 @@
     "status": null,
     "rating": -0.018,
     "plays_prior": 1662,
-    "career_starts": 113,
+    "career_starts": 114,
     "usual_starter": "00-0030565",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -3998,7 +3998,7 @@
     "status": null,
     "rating": 0.0379,
     "plays_prior": 1352,
-    "career_starts": 186,
+    "career_starts": 187,
     "usual_starter": "00-0029604",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4022,7 +4022,7 @@
     "status": null,
     "rating": -0.0773,
     "plays_prior": 314,
-    "career_starts": 177,
+    "career_starts": 178,
     "usual_starter": "00-0027973",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4058,7 +4058,7 @@
     "status": null,
     "rating": 0.1175,
     "plays_prior": 1535,
-    "career_starts": 159,
+    "career_starts": 160,
     "usual_starter": "00-0033077",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4070,7 +4070,7 @@
     "status": null,
     "rating": -0.0381,
     "plays_prior": 585,
-    "career_starts": 18,
+    "career_starts": 19,
     "usual_starter": "00-0039923",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4094,7 +4094,7 @@
     "status": null,
     "rating": -0.0642,
     "plays_prior": 1127,
-    "career_starts": 31,
+    "career_starts": 32,
     "usual_starter": "00-0040676",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4106,7 +4106,7 @@
     "status": null,
     "rating": 0.0147,
     "plays_prior": 419,
-    "career_starts": 30,
+    "career_starts": 31,
     "usual_starter": "00-0034771",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4130,7 +4130,7 @@
     "status": null,
     "rating": 0.0036,
     "plays_prior": 1581,
-    "career_starts": 56,
+    "career_starts": 57,
     "usual_starter": "00-0039150",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4142,7 +4142,7 @@
     "status": null,
     "rating": 0.0649,
     "plays_prior": 1667,
-    "career_starts": 103,
+    "career_starts": 104,
     "usual_starter": "00-0034869",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4166,7 +4166,7 @@
     "status": null,
     "rating": 0.0898,
     "plays_prior": 1513,
-    "career_starts": 94,
+    "career_starts": 95,
     "usual_starter": "00-0036971",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4178,7 +4178,7 @@
     "status": null,
     "rating": 0.0977,
     "plays_prior": 1479,
-    "career_starts": 36,
+    "career_starts": 37,
     "usual_starter": "00-0039910",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4202,7 +4202,7 @@
     "status": null,
     "rating": 0.0151,
     "plays_prior": 45,
-    "career_starts": 2,
+    "career_starts": 3,
     "usual_starter": "00-0039577",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4214,7 +4214,7 @@
     "status": null,
     "rating": -0.0079,
     "plays_prior": 165,
-    "career_starts": 5,
+    "career_starts": 6,
     "usual_starter": "00-0041562",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4238,7 +4238,7 @@
     "status": null,
     "rating": 0.0378,
     "plays_prior": 1869,
-    "career_starts": 47,
+    "career_starts": 48,
     "usual_starter": "00-0039918",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4250,7 +4250,7 @@
     "status": null,
     "rating": 0.1691,
     "plays_prior": 1779,
-    "career_starts": 174,
+    "career_starts": 175,
     "usual_starter": "00-0033106",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4274,7 +4274,7 @@
     "status": null,
     "rating": 0.198,
     "plays_prior": 1379,
-    "career_starts": 66,
+    "career_starts": 67,
     "usual_starter": "00-0037834",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4286,7 +4286,7 @@
     "status": null,
     "rating": -0.0226,
     "plays_prior": 243,
-    "career_starts": 7,
+    "career_starts": 8,
     "usual_starter": "00-0039398",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4310,7 +4310,7 @@
     "status": null,
     "rating": 0.1572,
     "plays_prior": 1563,
-    "career_starts": 66,
+    "career_starts": 67,
     "usual_starter": "00-0036264",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4322,7 +4322,7 @@
     "status": null,
     "rating": 0.0456,
     "plays_prior": 1846,
-    "career_starts": 65,
+    "career_starts": 66,
     "usual_starter": "00-0039163",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4346,7 +4346,7 @@
     "status": null,
     "rating": 0.0036,
     "plays_prior": 1581,
-    "career_starts": 56,
+    "career_starts": 57,
     "usual_starter": "00-0039150",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4358,7 +4358,7 @@
     "status": null,
     "rating": -0.0773,
     "plays_prior": 314,
-    "career_starts": 177,
+    "career_starts": 178,
     "usual_starter": "00-0027973",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4382,7 +4382,7 @@
     "status": null,
     "rating": 0.0379,
     "plays_prior": 1352,
-    "career_starts": 186,
+    "career_starts": 187,
     "usual_starter": "00-0029604",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4394,7 +4394,7 @@
     "status": null,
     "rating": 0.0378,
     "plays_prior": 1869,
-    "career_starts": 47,
+    "career_starts": 48,
     "usual_starter": "00-0039918",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4418,7 +4418,7 @@
     "status": null,
     "rating": 0.1513,
     "plays_prior": 1577,
-    "career_starts": 98,
+    "career_starts": 99,
     "usual_starter": "00-0036442",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4430,7 +4430,7 @@
     "status": null,
     "rating": -0.0502,
     "plays_prior": 378,
-    "career_starts": 11,
+    "career_starts": 12,
     "usual_starter": "00-0040668",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4454,7 +4454,7 @@
     "status": null,
     "rating": 0.0977,
     "plays_prior": 1479,
-    "career_starts": 36,
+    "career_starts": 37,
     "usual_starter": "00-0039910",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4466,7 +4466,7 @@
     "status": null,
     "rating": 0.1175,
     "plays_prior": 1535,
-    "career_starts": 159,
+    "career_starts": 160,
     "usual_starter": "00-0033077",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4490,7 +4490,7 @@
     "status": null,
     "rating": 0.1572,
     "plays_prior": 1563,
-    "career_starts": 66,
+    "career_starts": 67,
     "usual_starter": "00-0036264",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4502,7 +4502,7 @@
     "status": null,
     "rating": 0.1691,
     "plays_prior": 1779,
-    "career_starts": 174,
+    "career_starts": 175,
     "usual_starter": "00-0033106",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4526,7 +4526,7 @@
     "status": null,
     "rating": -0.0079,
     "plays_prior": 458,
-    "career_starts": 13,
+    "career_starts": 14,
     "usual_starter": "00-0039164",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4538,7 +4538,7 @@
     "status": null,
     "rating": 0.0898,
     "plays_prior": 1513,
-    "career_starts": 94,
+    "career_starts": 95,
     "usual_starter": "00-0036971",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4562,7 +4562,7 @@
     "status": null,
     "rating": 0.0619,
     "plays_prior": 1982,
-    "career_starts": 50,
+    "career_starts": 51,
     "usual_starter": "00-0039732",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4574,7 +4574,7 @@
     "status": null,
     "rating": 0.0238,
     "plays_prior": 1779,
-    "career_starts": 111,
+    "career_starts": 112,
     "usual_starter": "00-0036355",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4598,7 +4598,7 @@
     "status": null,
     "rating": 0.1321,
     "plays_prior": 1887,
-    "career_starts": 161,
+    "career_starts": 162,
     "usual_starter": "00-0033873",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4610,7 +4610,7 @@
     "status": null,
     "rating": -0.0079,
     "plays_prior": 165,
-    "career_starts": 5,
+    "career_starts": 6,
     "usual_starter": "00-0041562",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4634,7 +4634,7 @@
     "status": null,
     "rating": -0.0522,
     "plays_prior": 201,
-    "career_starts": 14,
+    "career_starts": 15,
     "usual_starter": "00-0038476",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4646,7 +4646,7 @@
     "status": null,
     "rating": -0.0861,
     "plays_prior": 200,
-    "career_starts": 6,
+    "career_starts": 7,
     "usual_starter": "00-0040014",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4670,7 +4670,7 @@
     "status": null,
     "rating": 0.2077,
     "plays_prior": 1930,
-    "career_starts": 153,
+    "career_starts": 154,
     "usual_starter": "00-0034857",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4682,7 +4682,7 @@
     "status": null,
     "rating": -0.018,
     "plays_prior": 1662,
-    "career_starts": 113,
+    "career_starts": 114,
     "usual_starter": "00-0030565",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4706,7 +4706,7 @@
     "status": null,
     "rating": -0.0381,
     "plays_prior": 585,
-    "career_starts": 18,
+    "career_starts": 19,
     "usual_starter": "00-0039923",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4718,7 +4718,7 @@
     "status": null,
     "rating": -0.0226,
     "plays_prior": 243,
-    "career_starts": 7,
+    "career_starts": 8,
     "usual_starter": "00-0039398",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4742,7 +4742,7 @@
     "status": null,
     "rating": -0.0093,
     "plays_prior": 1269,
-    "career_starts": 77,
+    "career_starts": 78,
     "usual_starter": "00-0033119",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4754,7 +4754,7 @@
     "status": null,
     "rating": 0.0147,
     "plays_prior": 419,
-    "career_starts": 30,
+    "career_starts": 31,
     "usual_starter": "00-0034771",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4778,7 +4778,7 @@
     "status": null,
     "rating": 0.0943,
     "plays_prior": 1932,
-    "career_starts": 266,
+    "career_starts": 267,
     "usual_starter": "00-0026498",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4790,7 +4790,7 @@
     "status": null,
     "rating": 0.0649,
     "plays_prior": 1667,
-    "career_starts": 103,
+    "career_starts": 104,
     "usual_starter": "00-0034869",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4814,7 +4814,7 @@
     "status": null,
     "rating": 0.0151,
     "plays_prior": 45,
-    "career_starts": 2,
+    "career_starts": 3,
     "usual_starter": "00-0039577",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4826,7 +4826,7 @@
     "status": null,
     "rating": 0.198,
     "plays_prior": 1379,
-    "career_starts": 66,
+    "career_starts": 67,
     "usual_starter": "00-0037834",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4862,7 +4862,7 @@
     "status": null,
     "rating": 0.0829,
     "plays_prior": 1691,
-    "career_starts": 136,
+    "career_starts": 137,
     "usual_starter": "00-0034855",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4886,7 +4886,7 @@
     "status": null,
     "rating": 0.0456,
     "plays_prior": 1846,
-    "career_starts": 65,
+    "career_starts": 66,
     "usual_starter": "00-0039163",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
@@ -4898,7 +4898,7 @@
     "status": null,
     "rating": -0.0642,
     "plays_prior": 1127,
-    "career_starts": 31,
+    "career_starts": 32,
     "usual_starter": "00-0040676",
     "replaces": null,
     "depth_as_of": "2026-12-17T17:01:04+00:00"
