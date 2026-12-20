@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T18:00:50.760516+00:00",
+ "built_at": "2026-12-20T00:38:02.210416+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -2674,7 +2674,7 @@
    "report_as_of": "2026-12-19T18:00:49.817867+00:00",
    "depth_as_of": "2026-12-19T17:01:18+00:00",
    "qb_rating_diff": -0.0875,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.200299,
