@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T19:45:15.867266+00:00",
+ "built_at": "2026-12-25T02:18:07.245138+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -3222,7 +3222,7 @@
    "report_as_of": "2026-12-24T19:45:15.075352+00:00",
    "depth_as_of": "2026-12-24T17:01:17+00:00",
    "qb_rating_diff": -0.0621,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.39705,
@@ -3801,8 +3801,80 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.655918,
-   "p_v2": 0.732381
+   "p_v1": 0.663224,
+   "p_v2": 0.736326
+  },
+  "2026_17_WAS_JAX": {
+   "week": 17,
+   "kickoff": "2027-01-02T21:30:00+00:00",
+   "home": {
+    "team": "JAX",
+    "qb_id": "00-0036971",
+    "name": "Trevor Lawrence",
+    "status": null,
+    "rating": 0.0898,
+    "plays_prior": 1513,
+    "career_starts": 95,
+    "usual_starter": "00-0036971",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "away": {
+    "team": "WAS",
+    "qb_id": "00-0039910",
+    "name": "Jayden Daniels",
+    "status": null,
+    "rating": 0.0974,
+    "plays_prior": 1509,
+    "career_starts": 37,
+    "usual_starter": "00-0039910",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-24T17:01:17+00:00",
+   "qb_rating_diff": -0.0076,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.785232,
+   "p_v2": 0.728397
+  },
+  "2026_17_KC_LAC": {
+   "week": 17,
+   "kickoff": "2027-01-03T01:00:00+00:00",
+   "home": {
+    "team": "LAC",
+    "qb_id": "00-0036355",
+    "name": "Justin Herbert",
+    "status": null,
+    "rating": 0.0224,
+    "plays_prior": 1831,
+    "career_starts": 112,
+    "usual_starter": "00-0036355",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "away": {
+    "team": "KC",
+    "qb_id": "00-0033873",
+    "name": "Patrick Mahomes",
+    "status": null,
+    "rating": 0.1252,
+    "plays_prior": 1919,
+    "career_starts": 162,
+    "usual_starter": "00-0033873",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-24T17:01:17+00:00",
+   "qb_rating_diff": -0.1028,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.316067,
+   "p_v2": 0.315026
   },
   "2026_17_BUF_MIA": {
    "week": 17,
@@ -3840,42 +3912,6 @@
    "p_v1": 0.094129,
    "p_v2": 0.128176
   },
-  "2026_17_DEN_NE": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "NE",
-    "qb_id": "00-0038476",
-    "name": "Tommy DeVito",
-    "status": null,
-    "rating": -0.0376,
-    "plays_prior": 243,
-    "career_starts": 15,
-    "usual_starter": "00-0038476",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "away": {
-    "team": "DEN",
-    "qb_id": "00-0039732",
-    "name": "Bo Nix",
-    "status": null,
-    "rating": 0.0625,
-    "plays_prior": 2028,
-    "career_starts": 51,
-    "usual_starter": "00-0039732",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-24T17:01:17+00:00",
-   "qb_rating_diff": -0.1001,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.482774,
-   "p_v2": 0.465131
-  },
   "2026_17_IND_CLE": {
    "week": 17,
    "kickoff": "2027-01-03T18:00:00+00:00",
@@ -3909,44 +3945,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.72429,
-   "p_v2": 0.661768
-  },
-  "2026_17_KC_LAC": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "LAC",
-    "qb_id": "00-0036355",
-    "name": "Justin Herbert",
-    "status": null,
-    "rating": 0.0224,
-    "plays_prior": 1831,
-    "career_starts": 112,
-    "usual_starter": "00-0036355",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "away": {
-    "team": "KC",
-    "qb_id": "00-0033873",
-    "name": "Patrick Mahomes",
-    "status": null,
-    "rating": 0.1252,
-    "plays_prior": 1919,
-    "career_starts": 162,
-    "usual_starter": "00-0033873",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-24T17:01:17+00:00",
-   "qb_rating_diff": -0.1028,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.316067,
-   "p_v2": 0.315026
+   "p_v1": 0.717745,
+   "p_v2": 0.657227
   },
   "2026_17_LA_TB": {
    "week": 17,
@@ -4017,8 +4017,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.349244,
-   "p_v2": 0.370291
+   "p_v1": 0.341885,
+   "p_v2": 0.365588
   },
   "2026_17_NO_ATL": {
    "week": 17,
@@ -4164,42 +4164,6 @@
    "p_v1": 0.392593,
    "p_v2": 0.410776
   },
-  "2026_17_WAS_JAX": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "JAX",
-    "qb_id": "00-0036971",
-    "name": "Trevor Lawrence",
-    "status": null,
-    "rating": 0.0898,
-    "plays_prior": 1513,
-    "career_starts": 95,
-    "usual_starter": "00-0036971",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "away": {
-    "team": "WAS",
-    "qb_id": "00-0039910",
-    "name": "Jayden Daniels",
-    "status": null,
-    "rating": 0.0974,
-    "plays_prior": 1509,
-    "career_starts": 37,
-    "usual_starter": "00-0039910",
-    "replaces": null,
-    "depth_as_of": "2026-12-24T17:01:17+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-24T17:01:17+00:00",
-   "qb_rating_diff": -0.0076,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.790668,
-   "p_v2": 0.732379
-  },
   "2026_17_LV_ARI": {
    "week": 17,
    "kickoff": "2027-01-03T21:05:00+00:00",
@@ -4274,7 +4238,7 @@
   },
   "2026_17_PHI_SF": {
    "week": 17,
-   "kickoff": "2027-01-04T01:20:00+00:00",
+   "kickoff": "2027-01-03T21:25:00+00:00",
    "home": {
     "team": "SF",
     "qb_id": "00-0037834",
@@ -4307,6 +4271,42 @@
    "reason": "no injury report yet",
    "p_v1": 0.897693,
    "p_v2": 0.910641
+  },
+  "2026_17_DEN_NE": {
+   "week": 17,
+   "kickoff": "2027-01-04T01:20:00+00:00",
+   "home": {
+    "team": "NE",
+    "qb_id": "00-0038476",
+    "name": "Tommy DeVito",
+    "status": null,
+    "rating": -0.0376,
+    "plays_prior": 243,
+    "career_starts": 15,
+    "usual_starter": "00-0038476",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "away": {
+    "team": "DEN",
+    "qb_id": "00-0039732",
+    "name": "Bo Nix",
+    "status": null,
+    "rating": 0.0625,
+    "plays_prior": 2028,
+    "career_starts": 51,
+    "usual_starter": "00-0039732",
+    "replaces": null,
+    "depth_as_of": "2026-12-24T17:01:17+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-24T17:01:17+00:00",
+   "qb_rating_diff": -0.1001,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.482774,
+   "p_v2": 0.465131
   },
   "2026_17_HOU_GB": {
    "week": 17,
@@ -4485,8 +4485,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.580712,
-   "p_v2": 0.58833
+   "p_v1": 0.588613,
+   "p_v2": 0.593219
   },
   "2026_18_DET_GB": {
    "week": 18,
@@ -4557,8 +4557,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.244905,
-   "p_v2": 0.266273
+   "p_v1": 0.238937,
+   "p_v2": 0.262341
   },
   "2026_18_LAC_DEN": {
    "week": 18,
@@ -4593,8 +4593,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.817431,
-   "p_v2": 0.790833
+   "p_v1": 0.812525,
+   "p_v2": 0.787468
   },
   "2026_18_LV_KC": {
    "week": 18,
@@ -4629,8 +4629,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.798676,
-   "p_v2": 0.793683
+   "p_v1": 0.803857,
+   "p_v2": 0.796975
   },
   "2026_18_MIA_NE": {
    "week": 18,
