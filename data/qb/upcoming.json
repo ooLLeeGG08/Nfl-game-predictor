@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T19:31:35.414704+00:00",
+ "built_at": "2026-12-26T02:08:36.035895+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -3294,7 +3294,7 @@
    "report_as_of": "2026-12-25T19:31:34.774532+00:00",
    "depth_as_of": "2026-12-25T17:01:07+00:00",
    "qb_rating_diff": -0.1486,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.451168,
@@ -3330,7 +3330,7 @@
    "report_as_of": "2026-12-25T19:31:34.774532+00:00",
    "depth_as_of": "2026-12-25T17:01:07+00:00",
    "qb_rating_diff": -0.0272,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.679026,
@@ -3909,8 +3909,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.094129,
-   "p_v2": 0.128176
+   "p_v1": 0.093704,
+   "p_v2": 0.126557
   },
   "2026_17_IND_CLE": {
    "week": 17,
@@ -4233,8 +4233,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.60997,
-   "p_v2": 0.536324
+   "p_v1": 0.614425,
+   "p_v2": 0.539235
   },
   "2026_17_PHI_SF": {
    "week": 17,
@@ -4305,8 +4305,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.482774,
-   "p_v2": 0.465131
+   "p_v1": 0.511412,
+   "p_v2": 0.485959
   },
   "2026_17_HOU_GB": {
    "week": 17,
@@ -4341,8 +4341,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.620972,
-   "p_v2": 0.670015
+   "p_v1": 0.620707,
+   "p_v2": 0.674131
   },
   "2026_18_ATL_CAR": {
    "week": 18,
@@ -4413,8 +4413,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.477084,
-   "p_v2": 0.478917
+   "p_v1": 0.472404,
+   "p_v2": 0.475995
   },
   "2026_18_CLE_CIN": {
    "week": 18,
@@ -4521,8 +4521,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.421618,
-   "p_v2": 0.442919
+   "p_v1": 0.421343,
+   "p_v2": 0.447532
   },
   "2026_18_JAX_IND": {
    "week": 18,
@@ -4593,8 +4593,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.812525,
-   "p_v2": 0.787468
+   "p_v1": 0.794442,
+   "p_v2": 0.773154
   },
   "2026_18_LV_KC": {
    "week": 18,
@@ -4701,8 +4701,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.857191,
-   "p_v2": 0.87023
+   "p_v1": 0.8578,
+   "p_v2": 0.871866
   },
   "2026_18_PHI_NYG": {
    "week": 18,
