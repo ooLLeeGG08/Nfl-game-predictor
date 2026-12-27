@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T18:35:58.694808+00:00",
+ "built_at": "2026-12-27T01:18:59.873503+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -616,42 +616,6 @@
    "p_v1": 0.613906,
    "p_v2": 0.612632
   },
-  "2026_11_JAX_NYG": {
-   "week": 11,
-   "kickoff": "2026-11-22T21:25:00+00:00",
-   "home": {
-    "team": "NYG",
-    "qb_id": "00-0039923",
-    "name": "J.J. McCarthy",
-    "status": null,
-    "rating": -0.0484,
-    "plays_prior": 436,
-    "career_starts": 13,
-    "usual_starter": "00-0039923",
-    "replaces": null,
-    "depth_as_of": "2026-11-22T15:12:52+00:00"
-   },
-   "away": {
-    "team": "JAX",
-    "qb_id": "00-0036971",
-    "name": "Trevor Lawrence",
-    "status": null,
-    "rating": 0.1109,
-    "plays_prior": 1346,
-    "career_starts": 89,
-    "usual_starter": "00-0036971",
-    "replaces": null,
-    "depth_as_of": "2026-11-22T15:12:52+00:00"
-   },
-   "report_as_of": "2026-11-22T20:33:45.999936+00:00",
-   "depth_as_of": "2026-11-22T15:12:52+00:00",
-   "qb_rating_diff": -0.1593,
-   "frozen": true,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.362963,
-   "p_v2": 0.304664
-  },
   "2026_11_MIA_BUF": {
    "week": 11,
    "kickoff": "2026-11-22T18:00:00+00:00",
@@ -723,6 +687,42 @@
    "reason": null,
    "p_v1": 0.841387,
    "p_v2": 0.7936
+  },
+  "2026_11_PIT_PHI": {
+   "week": 11,
+   "kickoff": "2026-11-22T21:25:00+00:00",
+   "home": {
+    "team": "PHI",
+    "qb_id": "00-0039398",
+    "name": "Joe Milton III",
+    "status": null,
+    "rating": 0.0037,
+    "plays_prior": 118,
+    "career_starts": 2,
+    "usual_starter": "00-0038400",
+    "replaces": null,
+    "depth_as_of": "2026-11-21T15:17:24+00:00"
+   },
+   "away": {
+    "team": "PIT",
+    "qb_id": "00-0023459",
+    "name": "Aaron Rodgers",
+    "status": null,
+    "rating": -0.0011,
+    "plays_prior": 1588,
+    "career_starts": 287,
+    "usual_starter": "00-0023459",
+    "replaces": null,
+    "depth_as_of": "2026-11-21T15:17:24+00:00"
+   },
+   "report_as_of": "2026-11-21T20:20:38.230809+00:00",
+   "depth_as_of": "2026-11-21T15:17:24+00:00",
+   "qb_rating_diff": 0.0048,
+   "frozen": true,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.389104,
+   "p_v2": 0.408897
   },
   "2026_11_TB_DET": {
    "week": 11,
@@ -832,6 +832,42 @@
    "p_v1": 0.641496,
    "p_v2": 0.61622
   },
+  "2026_11_JAX_NYG": {
+   "week": 11,
+   "kickoff": "2026-11-22T21:25:00+00:00",
+   "home": {
+    "team": "NYG",
+    "qb_id": "00-0039923",
+    "name": "J.J. McCarthy",
+    "status": null,
+    "rating": -0.0484,
+    "plays_prior": 436,
+    "career_starts": 13,
+    "usual_starter": "00-0039923",
+    "replaces": null,
+    "depth_as_of": "2026-11-22T15:12:52+00:00"
+   },
+   "away": {
+    "team": "JAX",
+    "qb_id": "00-0036971",
+    "name": "Trevor Lawrence",
+    "status": null,
+    "rating": 0.1109,
+    "plays_prior": 1346,
+    "career_starts": 89,
+    "usual_starter": "00-0036971",
+    "replaces": null,
+    "depth_as_of": "2026-11-22T15:12:52+00:00"
+   },
+   "report_as_of": "2026-11-22T20:33:45.999936+00:00",
+   "depth_as_of": "2026-11-22T15:12:52+00:00",
+   "qb_rating_diff": -0.1593,
+   "frozen": true,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.362963,
+   "p_v2": 0.304664
+  },
   "2026_11_LV_DEN": {
    "week": 11,
    "kickoff": "2026-11-22T21:25:00+00:00",
@@ -867,42 +903,6 @@
    "reason": null,
    "p_v1": 0.849441,
    "p_v2": 0.831133
-  },
-  "2026_11_PIT_PHI": {
-   "week": 11,
-   "kickoff": "2026-11-22T21:25:00+00:00",
-   "home": {
-    "team": "PHI",
-    "qb_id": "00-0039398",
-    "name": "Joe Milton III",
-    "status": null,
-    "rating": 0.0037,
-    "plays_prior": 118,
-    "career_starts": 2,
-    "usual_starter": "00-0038400",
-    "replaces": null,
-    "depth_as_of": "2026-11-21T15:17:24+00:00"
-   },
-   "away": {
-    "team": "PIT",
-    "qb_id": "00-0023459",
-    "name": "Aaron Rodgers",
-    "status": null,
-    "rating": -0.0011,
-    "plays_prior": 1588,
-    "career_starts": 287,
-    "usual_starter": "00-0023459",
-    "replaces": null,
-    "depth_as_of": "2026-11-21T15:17:24+00:00"
-   },
-   "report_as_of": "2026-11-21T20:20:38.230809+00:00",
-   "depth_as_of": "2026-11-21T15:17:24+00:00",
-   "qb_rating_diff": 0.0048,
-   "frozen": true,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.389104,
-   "p_v2": 0.408897
   },
   "2026_11_MIN_SF": {
    "week": 11,
@@ -1228,42 +1228,6 @@
    "p_v1": 0.761623,
    "p_v2": 0.756892
   },
-  "2026_12_LV_CLE": {
-   "week": 12,
-   "kickoff": "2026-11-30T01:20:00+00:00",
-   "home": {
-    "team": "CLE",
-    "qb_id": "00-0033537",
-    "name": "Deshaun Watson",
-    "status": null,
-    "rating": -0.0718,
-    "plays_prior": 665,
-    "career_starts": 84,
-    "usual_starter": "00-0033537",
-    "replaces": null,
-    "depth_as_of": "2026-11-29T07:01:16+00:00"
-   },
-   "away": {
-    "team": "LV",
-    "qb_id": "00-0041562",
-    "name": "Fernando Mendoza",
-    "status": null,
-    "rating": -0.0061,
-    "plays_prior": 96,
-    "career_starts": 2,
-    "usual_starter": "00-0041562",
-    "replaces": null,
-    "depth_as_of": "2026-11-29T07:01:16+00:00"
-   },
-   "report_as_of": "2026-11-29T21:32:46.394768+00:00",
-   "depth_as_of": "2026-11-29T07:01:16+00:00",
-   "qb_rating_diff": -0.0657,
-   "frozen": true,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.727866,
-   "p_v2": 0.654292
-  },
   "2026_12_NO_CIN": {
    "week": 12,
    "kickoff": "2026-11-29T18:00:00+00:00",
@@ -1408,6 +1372,46 @@
    "p_v1": 0.889066,
    "p_v2": 0.890442
   },
+  "2026_12_NE_LAC": {
+   "week": 12,
+   "kickoff": "2026-11-29T21:05:00+00:00",
+   "home": {
+    "team": "LAC",
+    "qb_id": "00-0040464",
+    "name": "DJ Uiagalelei",
+    "status": null,
+    "rating": 0.0316,
+    "plays_prior": 7,
+    "career_starts": 0,
+    "usual_starter": "00-0036355",
+    "replaces": {
+     "qb_id": "00-0036355",
+     "name": "Justin Herbert",
+     "status": "Out"
+    },
+    "depth_as_of": "2026-11-28T09:35:17+00:00"
+   },
+   "away": {
+    "team": "NE",
+    "qb_id": "00-0038476",
+    "name": "Tommy DeVito",
+    "status": null,
+    "rating": -0.0598,
+    "plays_prior": 99,
+    "career_starts": 11,
+    "usual_starter": "00-0039851",
+    "replaces": null,
+    "depth_as_of": "2026-11-28T09:35:17+00:00"
+   },
+   "report_as_of": "2026-11-28T21:29:09.405243+00:00",
+   "depth_as_of": "2026-11-28T09:35:17+00:00",
+   "qb_rating_diff": 0.0914,
+   "frozen": true,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.322084,
+   "p_v2": 0.431302
+  },
   "2026_12_SEA_SF": {
    "week": 12,
    "kickoff": "2026-11-29T21:25:00+00:00",
@@ -1484,45 +1488,41 @@
    "p_v1": 0.412327,
    "p_v2": 0.370382
   },
-  "2026_12_NE_LAC": {
+  "2026_12_LV_CLE": {
    "week": 12,
-   "kickoff": "2026-11-29T21:05:00+00:00",
+   "kickoff": "2026-11-30T01:20:00+00:00",
    "home": {
-    "team": "LAC",
-    "qb_id": "00-0040464",
-    "name": "DJ Uiagalelei",
+    "team": "CLE",
+    "qb_id": "00-0033537",
+    "name": "Deshaun Watson",
     "status": null,
-    "rating": 0.0316,
-    "plays_prior": 7,
-    "career_starts": 0,
-    "usual_starter": "00-0036355",
-    "replaces": {
-     "qb_id": "00-0036355",
-     "name": "Justin Herbert",
-     "status": "Out"
-    },
-    "depth_as_of": "2026-11-28T09:35:17+00:00"
+    "rating": -0.0718,
+    "plays_prior": 665,
+    "career_starts": 84,
+    "usual_starter": "00-0033537",
+    "replaces": null,
+    "depth_as_of": "2026-11-29T07:01:16+00:00"
    },
    "away": {
-    "team": "NE",
-    "qb_id": "00-0038476",
-    "name": "Tommy DeVito",
+    "team": "LV",
+    "qb_id": "00-0041562",
+    "name": "Fernando Mendoza",
     "status": null,
-    "rating": -0.0598,
-    "plays_prior": 99,
-    "career_starts": 11,
-    "usual_starter": "00-0039851",
+    "rating": -0.0061,
+    "plays_prior": 96,
+    "career_starts": 2,
+    "usual_starter": "00-0041562",
     "replaces": null,
-    "depth_as_of": "2026-11-28T09:35:17+00:00"
+    "depth_as_of": "2026-11-29T07:01:16+00:00"
    },
-   "report_as_of": "2026-11-28T21:29:09.405243+00:00",
-   "depth_as_of": "2026-11-28T09:35:17+00:00",
-   "qb_rating_diff": 0.0914,
+   "report_as_of": "2026-11-29T21:32:46.394768+00:00",
+   "depth_as_of": "2026-11-29T07:01:16+00:00",
+   "qb_rating_diff": -0.0657,
    "frozen": true,
    "available": true,
    "reason": null,
-   "p_v1": 0.322084,
-   "p_v2": 0.431302
+   "p_v1": 0.727866,
+   "p_v2": 0.654292
   },
   "2026_12_CAR_TB": {
    "week": 12,
@@ -2284,6 +2284,42 @@
    "p_v1": 0.607177,
    "p_v2": 0.624002
   },
+  "2026_14_KC_CIN": {
+   "week": 14,
+   "kickoff": "2026-12-13T18:00:00+00:00",
+   "home": {
+    "team": "CIN",
+    "qb_id": "00-0036442",
+    "name": "Joe Burrow",
+    "status": null,
+    "rating": 0.1552,
+    "plays_prior": 1538,
+    "career_starts": 96,
+    "usual_starter": "00-0036442",
+    "replaces": null,
+    "depth_as_of": "2026-12-13T07:01:19+00:00"
+   },
+   "away": {
+    "team": "KC",
+    "qb_id": "00-0033873",
+    "name": "Patrick Mahomes",
+    "status": null,
+    "rating": 0.135,
+    "plays_prior": 1847,
+    "career_starts": 159,
+    "usual_starter": "00-0033873",
+    "replaces": null,
+    "depth_as_of": "2026-12-13T07:01:19+00:00"
+   },
+   "report_as_of": "2026-12-13T09:31:37.059901+00:00",
+   "depth_as_of": "2026-12-13T07:01:19+00:00",
+   "qb_rating_diff": 0.0202,
+   "frozen": true,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.459436,
+   "p_v2": 0.49529
+  },
   "2026_14_NO_CAR": {
    "week": 14,
    "kickoff": "2026-12-13T18:00:00+00:00",
@@ -2427,42 +2463,6 @@
    "reason": null,
    "p_v1": 0.70348,
    "p_v2": 0.665118
-  },
-  "2026_14_KC_CIN": {
-   "week": 14,
-   "kickoff": "2026-12-13T18:00:00+00:00",
-   "home": {
-    "team": "CIN",
-    "qb_id": "00-0036442",
-    "name": "Joe Burrow",
-    "status": null,
-    "rating": 0.1552,
-    "plays_prior": 1538,
-    "career_starts": 96,
-    "usual_starter": "00-0036442",
-    "replaces": null,
-    "depth_as_of": "2026-12-13T07:01:19+00:00"
-   },
-   "away": {
-    "team": "KC",
-    "qb_id": "00-0033873",
-    "name": "Patrick Mahomes",
-    "status": null,
-    "rating": 0.135,
-    "plays_prior": 1847,
-    "career_starts": 159,
-    "usual_starter": "00-0033873",
-    "replaces": null,
-    "depth_as_of": "2026-12-13T07:01:19+00:00"
-   },
-   "report_as_of": "2026-12-13T09:31:37.059901+00:00",
-   "depth_as_of": "2026-12-13T07:01:19+00:00",
-   "qb_rating_diff": 0.0202,
-   "frozen": true,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.459436,
-   "p_v2": 0.49529
   },
   "2026_14_LA_SF": {
    "week": 14,
@@ -3336,82 +3336,6 @@
    "p_v1": 0.679026,
    "p_v2": 0.641208
   },
-  "2026_16_ARI_NO": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "NO",
-    "qb_id": "00-0039376",
-    "name": "Spencer Rattler",
-    "status": null,
-    "rating": -0.0763,
-    "plays_prior": 692,
-    "career_starts": 12,
-    "usual_starter": "00-0040743",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "ARI",
-    "qb_id": "00-0041561",
-    "name": "Carson Beck",
-    "status": null,
-    "rating": -0.0341,
-    "plays_prior": 47,
-    "career_starts": 0,
-    "usual_starter": "00-0035289",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0422,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.611643,
-   "p_v2": 0.575948
-  },
-  "2026_16_CAR_PIT": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "PIT",
-    "qb_id": "00-0040203",
-    "name": "Will Howard",
-    "status": null,
-    "rating": 0.0287,
-    "plays_prior": 0,
-    "career_starts": 0,
-    "usual_starter": "00-0023459",
-    "replaces": {
-     "qb_id": "00-0034771",
-     "name": "Mason Rudolph",
-     "status": "Out"
-    },
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "CAR",
-    "qb_id": "00-0039150",
-    "name": "Bryce Young",
-    "status": null,
-    "rating": 0.0168,
-    "plays_prior": 1613,
-    "career_starts": 51,
-    "usual_starter": "00-0039150",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": 0.0119,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.76596,
-   "p_v2": 0.73955
-  },
   "2026_16_CIN_IND": {
    "week": 16,
    "kickoff": "2026-12-27T18:00:00+00:00",
@@ -3442,155 +3366,11 @@
    "report_as_of": "2026-12-26T18:35:57.932306+00:00",
    "depth_as_of": "2026-12-26T17:01:09+00:00",
    "qb_rating_diff": -0.1582,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.344511,
    "p_v2": 0.30317
-  },
-  "2026_16_CLE_BAL": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "BAL",
-    "qb_id": "00-0033119",
-    "name": "Jacoby Brissett",
-    "status": null,
-    "rating": -0.0154,
-    "plays_prior": 1314,
-    "career_starts": 73,
-    "usual_starter": "00-0035993",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "CLE",
-    "qb_id": "00-0040668",
-    "name": "Shedeur Sanders",
-    "status": null,
-    "rating": -0.0565,
-    "plays_prior": 413,
-    "career_starts": 8,
-    "usual_starter": "00-0033537",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": 0.0411,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.578904,
-   "p_v2": 0.600703
-  },
-  "2026_16_LAC_MIA": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "MIA",
-    "qb_id": "00-0038128",
-    "name": "Malik Willis",
-    "status": null,
-    "rating": 0.074,
-    "plays_prior": 436,
-    "career_starts": 15,
-    "usual_starter": "00-0038128",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "LAC",
-    "qb_id": "00-0036355",
-    "name": "Justin Herbert",
-    "status": null,
-    "rating": 0.0224,
-    "plays_prior": 1831,
-    "career_starts": 107,
-    "usual_starter": "00-0036355",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": 0.0516,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.567513,
-   "p_v2": 0.589241
-  },
-  "2026_16_NE_NYJ": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "NYJ",
-    "qb_id": "00-0030565",
-    "name": "Geno Smith",
-    "status": null,
-    "rating": -0.0166,
-    "plays_prior": 1689,
-    "career_starts": 109,
-    "usual_starter": "00-0030565",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "NE",
-    "qb_id": "00-0038476",
-    "name": "Tommy DeVito",
-    "status": "Questionable",
-    "rating": -0.0376,
-    "plays_prior": 243,
-    "career_starts": 11,
-    "usual_starter": "00-0039851",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": 0.021,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.2399,
-   "p_v2": 0.315892
-  },
-  "2026_16_TB_ATL": {
-   "week": 16,
-   "kickoff": "2026-12-27T18:00:00+00:00",
-   "home": {
-    "team": "ATL",
-    "qb_id": "00-0027973",
-    "name": "Andy Dalton",
-    "status": null,
-    "rating": -0.0621,
-    "plays_prior": 355,
-    "career_starts": 175,
-    "usual_starter": "00-0039917",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "TB",
-    "qb_id": "00-0034855",
-    "name": "Baker Mayfield",
-    "status": null,
-    "rating": 0.0743,
-    "plays_prior": 1732,
-    "career_starts": 131,
-    "usual_starter": "00-0034855",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.1364,
-   "frozen": false,
-   "available": true,
-   "reason": null,
-   "p_v1": 0.490465,
-   "p_v2": 0.420141
   },
   "2026_16_WAS_MIN": {
    "week": 16,
@@ -3622,11 +3402,231 @@
    "report_as_of": "2026-12-26T18:35:57.932306+00:00",
    "depth_as_of": "2026-12-26T17:01:09+00:00",
    "qb_rating_diff": -0.0646,
-   "frozen": false,
+   "frozen": true,
    "available": true,
    "reason": null,
    "p_v1": 0.782963,
    "p_v2": 0.706782
+  },
+  "2026_16_ARI_NO": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "NO",
+    "qb_id": "00-0039376",
+    "name": "Spencer Rattler",
+    "status": null,
+    "rating": -0.0763,
+    "plays_prior": 692,
+    "career_starts": 15,
+    "usual_starter": "00-0039376",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "ARI",
+    "qb_id": "00-0041561",
+    "name": "Carson Beck",
+    "status": null,
+    "rating": -0.0341,
+    "plays_prior": 47,
+    "career_starts": 0,
+    "usual_starter": "00-0039577",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0422,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.688366,
+   "p_v2": 0.64785
+  },
+  "2026_16_CAR_PIT": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "PIT",
+    "qb_id": "00-0040203",
+    "name": "Will Howard",
+    "status": null,
+    "rating": 0.0287,
+    "plays_prior": 0,
+    "career_starts": 0,
+    "usual_starter": "00-0034771",
+    "replaces": {
+     "qb_id": "00-0034771",
+     "name": "Mason Rudolph",
+     "status": "Out"
+    },
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "CAR",
+    "qb_id": "00-0039150",
+    "name": "Bryce Young",
+    "status": null,
+    "rating": 0.0168,
+    "plays_prior": 1613,
+    "career_starts": 56,
+    "usual_starter": "00-0039150",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": 0.0119,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.571116,
+   "p_v2": 0.564317
+  },
+  "2026_16_CLE_BAL": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "BAL",
+    "qb_id": "00-0033119",
+    "name": "Jacoby Brissett",
+    "status": null,
+    "rating": -0.0154,
+    "plays_prior": 1314,
+    "career_starts": 77,
+    "usual_starter": "00-0033119",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "CLE",
+    "qb_id": "00-0040668",
+    "name": "Shedeur Sanders",
+    "status": null,
+    "rating": -0.0565,
+    "plays_prior": 413,
+    "career_starts": 11,
+    "usual_starter": "00-0040668",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": 0.0411,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.454635,
+   "p_v2": 0.500152
+  },
+  "2026_16_LAC_MIA": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "MIA",
+    "qb_id": "00-0038128",
+    "name": "Malik Willis",
+    "status": null,
+    "rating": 0.074,
+    "plays_prior": 436,
+    "career_starts": 14,
+    "usual_starter": "00-0040014",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "LAC",
+    "qb_id": "00-0036355",
+    "name": "Justin Herbert",
+    "status": null,
+    "rating": 0.0224,
+    "plays_prior": 1831,
+    "career_starts": 111,
+    "usual_starter": "00-0036355",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": 0.0516,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.406319,
+   "p_v2": 0.479263
+  },
+  "2026_16_NE_NYJ": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "NYJ",
+    "qb_id": "00-0030565",
+    "name": "Geno Smith",
+    "status": null,
+    "rating": -0.0166,
+    "plays_prior": 1689,
+    "career_starts": 113,
+    "usual_starter": "00-0030565",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "NE",
+    "qb_id": "00-0038476",
+    "name": "Tommy DeVito",
+    "status": "Questionable",
+    "rating": -0.0376,
+    "plays_prior": 243,
+    "career_starts": 14,
+    "usual_starter": "00-0038476",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": 0.021,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.376801,
+   "p_v2": 0.420093
+  },
+  "2026_16_TB_ATL": {
+   "week": 16,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "home": {
+    "team": "ATL",
+    "qb_id": "00-0027973",
+    "name": "Andy Dalton",
+    "status": null,
+    "rating": -0.0621,
+    "plays_prior": 355,
+    "career_starts": 177,
+    "usual_starter": "00-0027973",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "TB",
+    "qb_id": "00-0034855",
+    "name": "Baker Mayfield",
+    "status": null,
+    "rating": 0.0743,
+    "plays_prior": 1732,
+    "career_starts": 136,
+    "usual_starter": "00-0034855",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": "2026-12-26T18:35:57.932306+00:00",
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.1364,
+   "frozen": false,
+   "available": true,
+   "reason": null,
+   "p_v1": 0.492605,
+   "p_v2": 0.436217
   },
   "2026_16_TEN_LV": {
    "week": 16,
@@ -3638,8 +3638,8 @@
     "status": null,
     "rating": 0.0069,
     "plays_prior": 198,
-    "career_starts": 0,
-    "usual_starter": "00-0029604",
+    "career_starts": 5,
+    "usual_starter": "00-0041562",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -3650,7 +3650,7 @@
     "status": null,
     "rating": -0.0604,
     "plays_prior": 1172,
-    "career_starts": 26,
+    "career_starts": 31,
     "usual_starter": "00-0040676",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3661,8 +3661,8 @@
    "frozen": false,
    "available": true,
    "reason": null,
-   "p_v1": 0.690019,
-   "p_v2": 0.695052
+   "p_v1": 0.581319,
+   "p_v2": 0.618243
   },
   "2026_16_SF_KC": {
    "week": 16,
@@ -3674,7 +3674,7 @@
     "status": null,
     "rating": 0.1252,
     "plays_prior": 1919,
-    "career_starts": 156,
+    "career_starts": 161,
     "usual_starter": "00-0033873",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3686,7 +3686,7 @@
     "status": null,
     "rating": 0.1992,
     "plays_prior": 1416,
-    "career_starts": 62,
+    "career_starts": 66,
     "usual_starter": "00-0037834",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3697,8 +3697,8 @@
    "frozen": false,
    "available": true,
    "reason": null,
-   "p_v1": 0.443678,
-   "p_v2": 0.446437
+   "p_v1": 0.347535,
+   "p_v2": 0.341575
   },
   "2026_16_JAX_DAL": {
    "week": 16,
@@ -3710,7 +3710,7 @@
     "status": null,
     "rating": 0.1192,
     "plays_prior": 1570,
-    "career_starts": 155,
+    "career_starts": 159,
     "usual_starter": "00-0033077",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3733,8 +3733,8 @@
    "frozen": false,
    "available": true,
    "reason": null,
-   "p_v1": 0.328936,
-   "p_v2": 0.442653
+   "p_v1": 0.31562,
+   "p_v2": 0.439286
   },
   "2026_16_NYG_DET": {
    "week": 16,
@@ -3746,7 +3746,7 @@
     "status": null,
     "rating": 0.1658,
     "plays_prior": 1807,
-    "career_starts": 169,
+    "career_starts": 174,
     "usual_starter": "00-0033106",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3758,7 +3758,7 @@
     "status": null,
     "rating": -0.0349,
     "plays_prior": 611,
-    "career_starts": 13,
+    "career_starts": 18,
     "usual_starter": "00-0039923",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3769,8 +3769,8 @@
    "frozen": false,
    "available": true,
    "reason": null,
-   "p_v1": 0.689796,
-   "p_v2": 0.756683
+   "p_v1": 0.743581,
+   "p_v2": 0.790484
   },
   "2026_17_BAL_CIN": {
    "week": 17,
@@ -3782,7 +3782,7 @@
     "status": null,
     "rating": 0.149,
     "plays_prior": 1616,
-    "career_starts": 93,
+    "career_starts": 99,
     "usual_starter": "00-0036442",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -3794,8 +3794,8 @@
     "status": null,
     "rating": -0.0154,
     "plays_prior": 1314,
-    "career_starts": 73,
-    "usual_starter": "00-0035993",
+    "career_starts": 78,
+    "usual_starter": "00-0033119",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -3805,372 +3805,12 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.693238,
-   "p_v2": 0.738409
-  },
-  "2026_17_BUF_MIA": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "MIA",
-    "qb_id": "00-0038128",
-    "name": "Malik Willis",
-    "status": null,
-    "rating": 0.074,
-    "plays_prior": 436,
-    "career_starts": 15,
-    "usual_starter": "00-0038128",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "BUF",
-    "qb_id": "00-0034857",
-    "name": "Josh Allen",
-    "status": null,
-    "rating": 0.2133,
-    "plays_prior": 2015,
-    "career_starts": 148,
-    "usual_starter": "00-0034857",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.1393,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.194482,
-   "p_v2": 0.209569
-  },
-  "2026_17_DEN_NE": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "NE",
-    "qb_id": "00-0038476",
-    "name": "Tommy DeVito",
-    "status": null,
-    "rating": -0.0376,
-    "plays_prior": 243,
-    "career_starts": 11,
-    "usual_starter": "00-0039851",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "DEN",
-    "qb_id": "00-0039732",
-    "name": "Bo Nix",
-    "status": null,
-    "rating": 0.0631,
-    "plays_prior": 2075,
-    "career_starts": 45,
-    "usual_starter": "00-0039732",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.1007,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.559852,
-   "p_v2": 0.490081
-  },
-  "2026_17_IND_CLE": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "CLE",
-    "qb_id": "00-0040668",
-    "name": "Shedeur Sanders",
-    "status": null,
-    "rating": -0.0565,
-    "plays_prior": 413,
-    "career_starts": 8,
-    "usual_starter": "00-0033537",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "IND",
-    "qb_id": "00-0039164",
-    "name": "Anthony Richardson",
-    "status": null,
-    "rating": -0.0092,
-    "plays_prior": 500,
-    "career_starts": 10,
-    "usual_starter": "00-0035710",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0473,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.645398,
-   "p_v2": 0.613355
-  },
-  "2026_17_KC_LAC": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "LAC",
-    "qb_id": "00-0036355",
-    "name": "Justin Herbert",
-    "status": null,
-    "rating": 0.0224,
-    "plays_prior": 1831,
-    "career_starts": 107,
-    "usual_starter": "00-0036355",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "KC",
-    "qb_id": "00-0033873",
-    "name": "Patrick Mahomes",
-    "status": null,
-    "rating": 0.1252,
-    "plays_prior": 1919,
-    "career_starts": 156,
-    "usual_starter": "00-0033873",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.1028,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.333665,
-   "p_v2": 0.324814
-  },
-  "2026_17_LA_TB": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "TB",
-    "qb_id": "00-0034855",
-    "name": "Baker Mayfield",
-    "status": null,
-    "rating": 0.0743,
-    "plays_prior": 1732,
-    "career_starts": 131,
-    "usual_starter": "00-0034855",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "LA",
-    "qb_id": "00-0026498",
-    "name": "Matthew Stafford",
-    "status": null,
-    "rating": 0.0891,
-    "plays_prior": 2004,
-    "career_starts": 262,
-    "usual_starter": "00-0026498",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0148,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.470123,
-   "p_v2": 0.501348
-  },
-  "2026_17_MIN_NYJ": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "NYJ",
-    "qb_id": "00-0030565",
-    "name": "Geno Smith",
-    "status": null,
-    "rating": -0.0166,
-    "plays_prior": 1689,
-    "career_starts": 109,
-    "usual_starter": "00-0030565",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "MIN",
-    "qb_id": "00-0029604",
-    "name": "Kirk Cousins",
-    "status": null,
-    "rating": 0.0328,
-    "plays_prior": 1404,
-    "career_starts": 181,
-    "usual_starter": "00-0035228",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0494,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.267641,
-   "p_v2": 0.290437
-  },
-  "2026_17_NO_ATL": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "ATL",
-    "qb_id": "00-0035710",
-    "name": "Daniel Jones",
-    "status": null,
-    "rating": -0.0069,
-    "plays_prior": 1300,
-    "career_starts": 94,
-    "usual_starter": "00-0039917",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "NO",
-    "qb_id": "00-0040743",
-    "name": "Tyler Shough",
-    "status": null,
-    "rating": 0.012,
-    "plays_prior": 904,
-    "career_starts": 18,
-    "usual_starter": "00-0040743",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0189,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.622648,
-   "p_v2": 0.609083
-  },
-  "2026_17_NYG_DAL": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "DAL",
-    "qb_id": "00-0033077",
-    "name": "Dak Prescott",
-    "status": null,
-    "rating": 0.1192,
-    "plays_prior": 1570,
-    "career_starts": 155,
-    "usual_starter": "00-0033077",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "NYG",
-    "qb_id": "00-0039923",
-    "name": "J.J. McCarthy",
-    "status": null,
-    "rating": -0.0349,
-    "plays_prior": 611,
-    "career_starts": 13,
-    "usual_starter": "00-0039923",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": 0.1541,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.502878,
-   "p_v2": 0.60403
-  },
-  "2026_17_PIT_TEN": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "TEN",
-    "qb_id": "00-0040676",
-    "name": "Cam Ward",
-    "status": null,
-    "rating": -0.0604,
-    "plays_prior": 1172,
-    "career_starts": 26,
-    "usual_starter": "00-0040676",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "PIT",
-    "qb_id": "00-0040203",
-    "name": "Will Howard",
-    "status": null,
-    "rating": 0.0287,
-    "plays_prior": 0,
-    "career_starts": 0,
-    "usual_starter": "00-0023459",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0891,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.248416,
-   "p_v2": 0.259836
-  },
-  "2026_17_SEA_CAR": {
-   "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
-   "home": {
-    "team": "CAR",
-    "qb_id": "00-0039150",
-    "name": "Bryce Young",
-    "status": null,
-    "rating": 0.0168,
-    "plays_prior": 1613,
-    "career_starts": 51,
-    "usual_starter": "00-0039150",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "away": {
-    "team": "SEA",
-    "qb_id": "00-0034869",
-    "name": "Sam Darnold",
-    "status": null,
-    "rating": 0.0677,
-    "plays_prior": 1724,
-    "career_starts": 99,
-    "usual_starter": "00-0034869",
-    "replaces": null,
-    "depth_as_of": "2026-12-26T17:01:09+00:00"
-   },
-   "report_as_of": null,
-   "depth_as_of": "2026-12-26T17:01:09+00:00",
-   "qb_rating_diff": -0.0509,
-   "frozen": false,
-   "available": false,
-   "reason": "no injury report yet",
-   "p_v1": 0.335248,
-   "p_v2": 0.348986
+   "p_v1": 0.693036,
+   "p_v2": 0.755723
   },
   "2026_17_WAS_JAX": {
    "week": 17,
-   "kickoff": "2027-01-03T18:00:00+00:00",
+   "kickoff": "2027-01-02T21:30:00+00:00",
    "home": {
     "team": "JAX",
     "qb_id": "00-0036971",
@@ -4178,7 +3818,7 @@
     "status": null,
     "rating": 0.0898,
     "plays_prior": 1513,
-    "career_starts": 89,
+    "career_starts": 95,
     "usual_starter": "00-0036971",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4190,7 +3830,7 @@
     "status": null,
     "rating": 0.0974,
     "plays_prior": 1509,
-    "career_starts": 31,
+    "career_starts": 37,
     "usual_starter": "00-0039910",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4201,8 +3841,332 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.816593,
-   "p_v2": 0.761906
+   "p_v1": 0.785232,
+   "p_v2": 0.728397
+  },
+  "2026_17_KC_LAC": {
+   "week": 17,
+   "kickoff": "2027-01-03T01:00:00+00:00",
+   "home": {
+    "team": "LAC",
+    "qb_id": "00-0036355",
+    "name": "Justin Herbert",
+    "status": null,
+    "rating": 0.0224,
+    "plays_prior": 1831,
+    "career_starts": 112,
+    "usual_starter": "00-0036355",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "KC",
+    "qb_id": "00-0033873",
+    "name": "Patrick Mahomes",
+    "status": null,
+    "rating": 0.1252,
+    "plays_prior": 1919,
+    "career_starts": 162,
+    "usual_starter": "00-0033873",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.1028,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.316067,
+   "p_v2": 0.315026
+  },
+  "2026_17_BUF_MIA": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "MIA",
+    "qb_id": "00-0038128",
+    "name": "Malik Willis",
+    "status": null,
+    "rating": 0.074,
+    "plays_prior": 436,
+    "career_starts": 14,
+    "usual_starter": "00-0040014",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "BUF",
+    "qb_id": "00-0034857",
+    "name": "Josh Allen",
+    "status": null,
+    "rating": 0.2133,
+    "plays_prior": 2015,
+    "career_starts": 154,
+    "usual_starter": "00-0034857",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.1393,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.093202,
+   "p_v2": 0.126138
+  },
+  "2026_17_IND_CLE": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "CLE",
+    "qb_id": "00-0040668",
+    "name": "Shedeur Sanders",
+    "status": null,
+    "rating": -0.0565,
+    "plays_prior": 413,
+    "career_starts": 12,
+    "usual_starter": "00-0040668",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "IND",
+    "qb_id": "00-0039164",
+    "name": "Anthony Richardson",
+    "status": null,
+    "rating": -0.0092,
+    "plays_prior": 500,
+    "career_starts": 14,
+    "usual_starter": "00-0039164",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0473,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.743837,
+   "p_v2": 0.680041
+  },
+  "2026_17_LA_TB": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "TB",
+    "qb_id": "00-0034855",
+    "name": "Baker Mayfield",
+    "status": null,
+    "rating": 0.0743,
+    "plays_prior": 1732,
+    "career_starts": 137,
+    "usual_starter": "00-0034855",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "LA",
+    "qb_id": "00-0026498",
+    "name": "Matthew Stafford",
+    "status": null,
+    "rating": 0.0891,
+    "plays_prior": 2004,
+    "career_starts": 267,
+    "usual_starter": "00-0026498",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0148,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.387111,
+   "p_v2": 0.404779
+  },
+  "2026_17_MIN_NYJ": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "NYJ",
+    "qb_id": "00-0030565",
+    "name": "Geno Smith",
+    "status": null,
+    "rating": -0.0166,
+    "plays_prior": 1689,
+    "career_starts": 114,
+    "usual_starter": "00-0030565",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "MIN",
+    "qb_id": "00-0029604",
+    "name": "Kirk Cousins",
+    "status": null,
+    "rating": 0.0328,
+    "plays_prior": 1404,
+    "career_starts": 187,
+    "usual_starter": "00-0029604",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0494,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.341885,
+   "p_v2": 0.365588
+  },
+  "2026_17_NO_ATL": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "ATL",
+    "qb_id": "00-0035710",
+    "name": "Daniel Jones",
+    "status": null,
+    "rating": -0.0069,
+    "plays_prior": 1300,
+    "career_starts": 96,
+    "usual_starter": "00-0027973",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "NO",
+    "qb_id": "00-0040743",
+    "name": "Tyler Shough",
+    "status": null,
+    "rating": 0.012,
+    "plays_prior": 904,
+    "career_starts": 20,
+    "usual_starter": "00-0039376",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0189,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.535601,
+   "p_v2": 0.527774
+  },
+  "2026_17_NYG_DAL": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "DAL",
+    "qb_id": "00-0033077",
+    "name": "Dak Prescott",
+    "status": null,
+    "rating": 0.1192,
+    "plays_prior": 1570,
+    "career_starts": 160,
+    "usual_starter": "00-0033077",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "NYG",
+    "qb_id": "00-0039923",
+    "name": "J.J. McCarthy",
+    "status": null,
+    "rating": -0.0349,
+    "plays_prior": 611,
+    "career_starts": 19,
+    "usual_starter": "00-0039923",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": 0.1541,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.478961,
+   "p_v2": 0.565401
+  },
+  "2026_17_PIT_TEN": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "TEN",
+    "qb_id": "00-0040676",
+    "name": "Cam Ward",
+    "status": null,
+    "rating": -0.0604,
+    "plays_prior": 1172,
+    "career_starts": 32,
+    "usual_starter": "00-0040676",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "PIT",
+    "qb_id": "00-0040203",
+    "name": "Will Howard",
+    "status": null,
+    "rating": 0.0287,
+    "plays_prior": 0,
+    "career_starts": 1,
+    "usual_starter": "00-0034771",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0891,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.332084,
+   "p_v2": 0.326522
+  },
+  "2026_17_SEA_CAR": {
+   "week": 17,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "home": {
+    "team": "CAR",
+    "qb_id": "00-0039150",
+    "name": "Bryce Young",
+    "status": null,
+    "rating": 0.0168,
+    "plays_prior": 1613,
+    "career_starts": 57,
+    "usual_starter": "00-0039150",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "SEA",
+    "qb_id": "00-0034869",
+    "name": "Sam Darnold",
+    "status": null,
+    "rating": 0.0677,
+    "plays_prior": 1724,
+    "career_starts": 104,
+    "usual_starter": "00-0034869",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.0509,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.384526,
+   "p_v2": 0.395099
   },
   "2026_17_LV_ARI": {
    "week": 17,
@@ -4215,7 +4179,7 @@
     "rating": -0.0341,
     "plays_prior": 47,
     "career_starts": 0,
-    "usual_starter": "00-0035289",
+    "usual_starter": "00-0039577",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4226,8 +4190,8 @@
     "status": null,
     "rating": 0.0069,
     "plays_prior": 198,
-    "career_starts": 0,
-    "usual_starter": "00-0029604",
+    "career_starts": 6,
+    "usual_starter": "00-0041562",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4237,8 +4201,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.559358,
-   "p_v2": 0.527551
+   "p_v1": 0.526632,
+   "p_v2": 0.485976
   },
   "2026_17_DET_CHI": {
    "week": 17,
@@ -4250,7 +4214,7 @@
     "status": null,
     "rating": 0.0397,
     "plays_prior": 1951,
-    "career_starts": 42,
+    "career_starts": 48,
     "usual_starter": "00-0039918",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4262,7 +4226,7 @@
     "status": null,
     "rating": 0.1658,
     "plays_prior": 1807,
-    "career_starts": 169,
+    "career_starts": 175,
     "usual_starter": "00-0033106",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4273,12 +4237,12 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.635395,
-   "p_v2": 0.546227
+   "p_v1": 0.610675,
+   "p_v2": 0.537918
   },
   "2026_17_PHI_SF": {
    "week": 17,
-   "kickoff": "2027-01-04T01:20:00+00:00",
+   "kickoff": "2027-01-03T21:25:00+00:00",
    "home": {
     "team": "SF",
     "qb_id": "00-0037834",
@@ -4286,7 +4250,7 @@
     "status": null,
     "rating": 0.1992,
     "plays_prior": 1416,
-    "career_starts": 62,
+    "career_starts": 67,
     "usual_starter": "00-0037834",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4299,7 +4263,7 @@
     "rating": -0.0458,
     "plays_prior": 283,
     "career_starts": 4,
-    "usual_starter": "00-0038400",
+    "usual_starter": "00-0039398",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4309,8 +4273,44 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.82331,
-   "p_v2": 0.85042
+   "p_v1": 0.903745,
+   "p_v2": 0.918364
+  },
+  "2026_17_DEN_NE": {
+   "week": 17,
+   "kickoff": "2027-01-04T01:20:00+00:00",
+   "home": {
+    "team": "NE",
+    "qb_id": "00-0038476",
+    "name": "Tommy DeVito",
+    "status": null,
+    "rating": -0.0376,
+    "plays_prior": 243,
+    "career_starts": 15,
+    "usual_starter": "00-0038476",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "away": {
+    "team": "DEN",
+    "qb_id": "00-0039732",
+    "name": "Bo Nix",
+    "status": null,
+    "rating": 0.0631,
+    "plays_prior": 2075,
+    "career_starts": 51,
+    "usual_starter": "00-0039732",
+    "replaces": null,
+    "depth_as_of": "2026-12-26T17:01:09+00:00"
+   },
+   "report_as_of": null,
+   "depth_as_of": "2026-12-26T17:01:09+00:00",
+   "qb_rating_diff": -0.1007,
+   "frozen": false,
+   "available": false,
+   "reason": "no injury report yet",
+   "p_v1": 0.513386,
+   "p_v2": 0.485346
   },
   "2026_17_HOU_GB": {
    "week": 17,
@@ -4322,7 +4322,7 @@
     "status": null,
     "rating": 0.1607,
     "plays_prior": 1642,
-    "career_starts": 62,
+    "career_starts": 67,
     "usual_starter": "00-0036264",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4334,7 +4334,7 @@
     "status": null,
     "rating": 0.0371,
     "plays_prior": 1929,
-    "career_starts": 60,
+    "career_starts": 66,
     "usual_starter": "00-0039163",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4345,8 +4345,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.628881,
-   "p_v2": 0.673733
+   "p_v1": 0.622565,
+   "p_v2": 0.673685
   },
   "2026_18_ATL_CAR": {
    "week": 18,
@@ -4358,7 +4358,7 @@
     "status": null,
     "rating": 0.0168,
     "plays_prior": 1613,
-    "career_starts": 51,
+    "career_starts": 58,
     "usual_starter": "00-0039150",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4370,8 +4370,8 @@
     "status": null,
     "rating": -0.0069,
     "plays_prior": 1300,
-    "career_starts": 94,
-    "usual_starter": "00-0039917",
+    "career_starts": 97,
+    "usual_starter": "00-0035710",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4381,8 +4381,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.506269,
-   "p_v2": 0.529311
+   "p_v1": 0.757651,
+   "p_v2": 0.753326
   },
   "2026_18_CHI_MIN": {
    "week": 18,
@@ -4394,8 +4394,8 @@
     "status": null,
     "rating": 0.0328,
     "plays_prior": 1404,
-    "career_starts": 181,
-    "usual_starter": "00-0035228",
+    "career_starts": 188,
+    "usual_starter": "00-0029604",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4406,7 +4406,7 @@
     "status": null,
     "rating": 0.0397,
     "plays_prior": 1951,
-    "career_starts": 42,
+    "career_starts": 49,
     "usual_starter": "00-0039918",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4417,8 +4417,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.526289,
-   "p_v2": 0.552184
+   "p_v1": 0.476345,
+   "p_v2": 0.477317
   },
   "2026_18_CLE_CIN": {
    "week": 18,
@@ -4430,7 +4430,7 @@
     "status": null,
     "rating": 0.149,
     "plays_prior": 1616,
-    "career_starts": 93,
+    "career_starts": 100,
     "usual_starter": "00-0036442",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4442,8 +4442,8 @@
     "status": null,
     "rating": -0.0565,
     "plays_prior": 413,
-    "career_starts": 8,
-    "usual_starter": "00-0033537",
+    "career_starts": 13,
+    "usual_starter": "00-0040668",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4453,8 +4453,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.735493,
-   "p_v2": 0.781189
+   "p_v1": 0.619858,
+   "p_v2": 0.718344
   },
   "2026_18_DAL_WAS": {
    "week": 18,
@@ -4466,7 +4466,7 @@
     "status": null,
     "rating": 0.0974,
     "plays_prior": 1509,
-    "career_starts": 31,
+    "career_starts": 38,
     "usual_starter": "00-0039910",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4478,7 +4478,7 @@
     "status": null,
     "rating": 0.1192,
     "plays_prior": 1570,
-    "career_starts": 155,
+    "career_starts": 161,
     "usual_starter": "00-0033077",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4489,8 +4489,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.525041,
-   "p_v2": 0.546608
+   "p_v1": 0.588613,
+   "p_v2": 0.593219
   },
   "2026_18_DET_GB": {
    "week": 18,
@@ -4502,7 +4502,7 @@
     "status": null,
     "rating": 0.1607,
     "plays_prior": 1642,
-    "career_starts": 62,
+    "career_starts": 68,
     "usual_starter": "00-0036264",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4514,7 +4514,7 @@
     "status": null,
     "rating": 0.1658,
     "plays_prior": 1807,
-    "career_starts": 169,
+    "career_starts": 176,
     "usual_starter": "00-0033106",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4525,8 +4525,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.503727,
-   "p_v2": 0.529172
+   "p_v1": 0.423271,
+   "p_v2": 0.447031
   },
   "2026_18_JAX_IND": {
    "week": 18,
@@ -4538,8 +4538,8 @@
     "status": null,
     "rating": -0.0092,
     "plays_prior": 500,
-    "career_starts": 10,
-    "usual_starter": "00-0035710",
+    "career_starts": 15,
+    "usual_starter": "00-0039164",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4550,7 +4550,7 @@
     "status": null,
     "rating": 0.0898,
     "plays_prior": 1513,
-    "career_starts": 89,
+    "career_starts": 96,
     "usual_starter": "00-0036971",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4561,8 +4561,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.244073,
-   "p_v2": 0.246769
+   "p_v1": 0.215647,
+   "p_v2": 0.242901
   },
   "2026_18_LAC_DEN": {
    "week": 18,
@@ -4574,7 +4574,7 @@
     "status": null,
     "rating": 0.0631,
     "plays_prior": 2075,
-    "career_starts": 45,
+    "career_starts": 52,
     "usual_starter": "00-0039732",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4586,7 +4586,7 @@
     "status": null,
     "rating": 0.0224,
     "plays_prior": 1831,
-    "career_starts": 107,
+    "career_starts": 113,
     "usual_starter": "00-0036355",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4597,8 +4597,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.824156,
-   "p_v2": 0.806343
+   "p_v1": 0.793149,
+   "p_v2": 0.773584
   },
   "2026_18_LV_KC": {
    "week": 18,
@@ -4610,7 +4610,7 @@
     "status": null,
     "rating": 0.1252,
     "plays_prior": 1919,
-    "career_starts": 156,
+    "career_starts": 163,
     "usual_starter": "00-0033873",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4622,8 +4622,8 @@
     "status": null,
     "rating": 0.0069,
     "plays_prior": 198,
-    "career_starts": 0,
-    "usual_starter": "00-0029604",
+    "career_starts": 7,
+    "usual_starter": "00-0041562",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4633,8 +4633,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.712373,
-   "p_v2": 0.74178
+   "p_v1": 0.803857,
+   "p_v2": 0.796975
   },
   "2026_18_MIA_NE": {
    "week": 18,
@@ -4646,8 +4646,8 @@
     "status": null,
     "rating": -0.0376,
     "plays_prior": 243,
-    "career_starts": 11,
-    "usual_starter": "00-0039851",
+    "career_starts": 16,
+    "usual_starter": "00-0038476",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4658,8 +4658,8 @@
     "status": null,
     "rating": 0.074,
     "plays_prior": 436,
-    "career_starts": 15,
-    "usual_starter": "00-0038128",
+    "career_starts": 14,
+    "usual_starter": "00-0040014",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4669,8 +4669,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.814735,
-   "p_v2": 0.732175
+   "p_v1": 0.855298,
+   "p_v2": 0.777823
   },
   "2026_18_NYJ_BUF": {
    "week": 18,
@@ -4682,7 +4682,7 @@
     "status": null,
     "rating": 0.2133,
     "plays_prior": 2015,
-    "career_starts": 148,
+    "career_starts": 155,
     "usual_starter": "00-0034857",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4694,7 +4694,7 @@
     "status": null,
     "rating": -0.0166,
     "plays_prior": 1689,
-    "career_starts": 109,
+    "career_starts": 115,
     "usual_starter": "00-0030565",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4705,8 +4705,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.869306,
-   "p_v2": 0.881947
+   "p_v1": 0.858521,
+   "p_v2": 0.87229
   },
   "2026_18_PHI_NYG": {
    "week": 18,
@@ -4718,7 +4718,7 @@
     "status": null,
     "rating": -0.0349,
     "plays_prior": 611,
-    "career_starts": 13,
+    "career_starts": 20,
     "usual_starter": "00-0039923",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4731,7 +4731,7 @@
     "rating": -0.0458,
     "plays_prior": 283,
     "career_starts": 4,
-    "usual_starter": "00-0038400",
+    "usual_starter": "00-0039398",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4741,8 +4741,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.694607,
-   "p_v2": 0.665481
+   "p_v1": 0.72885,
+   "p_v2": 0.714244
   },
   "2026_18_PIT_BAL": {
    "week": 18,
@@ -4754,8 +4754,8 @@
     "status": null,
     "rating": -0.0154,
     "plays_prior": 1314,
-    "career_starts": 73,
-    "usual_starter": "00-0035993",
+    "career_starts": 79,
+    "usual_starter": "00-0033119",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4766,8 +4766,8 @@
     "status": null,
     "rating": 0.0287,
     "plays_prior": 0,
-    "career_starts": 0,
-    "usual_starter": "00-0023459",
+    "career_starts": 2,
+    "usual_starter": "00-0040203",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4777,8 +4777,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.406981,
-   "p_v2": 0.412094
+   "p_v1": 0.434751,
+   "p_v2": 0.416689
   },
   "2026_18_SEA_LA": {
    "week": 18,
@@ -4790,7 +4790,7 @@
     "status": null,
     "rating": 0.0891,
     "plays_prior": 2004,
-    "career_starts": 262,
+    "career_starts": 268,
     "usual_starter": "00-0026498",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4802,7 +4802,7 @@
     "status": null,
     "rating": 0.0677,
     "plays_prior": 1724,
-    "career_starts": 99,
+    "career_starts": 105,
     "usual_starter": "00-0034869",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4813,8 +4813,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.518425,
-   "p_v2": 0.540171
+   "p_v1": 0.378571,
+   "p_v2": 0.421863
   },
   "2026_18_SF_ARI": {
    "week": 18,
@@ -4827,7 +4827,7 @@
     "rating": -0.0341,
     "plays_prior": 47,
     "career_starts": 0,
-    "usual_starter": "00-0035289",
+    "usual_starter": "00-0039577",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4838,7 +4838,7 @@
     "status": null,
     "rating": 0.1992,
     "plays_prior": 1416,
-    "career_starts": 62,
+    "career_starts": 68,
     "usual_starter": "00-0037834",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4849,8 +4849,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.265107,
-   "p_v2": 0.228332
+   "p_v1": 0.116472,
+   "p_v2": 0.107416
   },
   "2026_18_TB_NO": {
    "week": 18,
@@ -4862,8 +4862,8 @@
     "status": null,
     "rating": 0.012,
     "plays_prior": 904,
-    "career_starts": 18,
-    "usual_starter": "00-0040743",
+    "career_starts": 20,
+    "usual_starter": "00-0039376",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
    },
@@ -4874,7 +4874,7 @@
     "status": null,
     "rating": 0.0743,
     "plays_prior": 1732,
-    "career_starts": 131,
+    "career_starts": 138,
     "usual_starter": "00-0034855",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4885,8 +4885,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.418136,
-   "p_v2": 0.397931
+   "p_v1": 0.509072,
+   "p_v2": 0.495955
   },
   "2026_18_TEN_HOU": {
    "week": 18,
@@ -4898,7 +4898,7 @@
     "status": null,
     "rating": 0.0371,
     "plays_prior": 1929,
-    "career_starts": 60,
+    "career_starts": 67,
     "usual_starter": "00-0039163",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4910,7 +4910,7 @@
     "status": null,
     "rating": -0.0604,
     "plays_prior": 1172,
-    "career_starts": 26,
+    "career_starts": 33,
     "usual_starter": "00-0040676",
     "replaces": null,
     "depth_as_of": "2026-12-26T17:01:09+00:00"
@@ -4921,8 +4921,8 @@
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
-   "p_v1": 0.761622,
-   "p_v2": 0.776214
+   "p_v1": 0.730854,
+   "p_v2": 0.739824
   }
  }
 }
