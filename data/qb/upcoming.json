@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T02:21:18.474484+00:00",
+ "built_at": "2026-12-31T20:46:18.726884+00:00",
  "season": 2026,
  "stale_days": 4,
  "model_v2": "v2-c1ea20c",
@@ -3780,12 +3780,12 @@
     "qb_id": "00-0036442",
     "name": "Joe Burrow",
     "status": null,
-    "rating": 0.1501,
+    "rating": 0.15,
     "plays_prior": 1641,
     "career_starts": 99,
     "usual_starter": "00-0036442",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "BAL",
@@ -3797,16 +3797,16 @@
     "career_starts": 78,
     "usual_starter": "00-0033119",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
-   "qb_rating_diff": 0.1682,
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
+   "qb_rating_diff": 0.1681,
    "frozen": false,
    "available": true,
    "reason": null,
    "p_v1": 0.658423,
-   "p_v2": 0.742619
+   "p_v2": 0.742579
   },
   "2026_17_WAS_JAX": {
    "week": 17,
@@ -3821,7 +3821,7 @@
     "career_starts": 95,
     "usual_starter": "00-0036971",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "WAS",
@@ -3833,10 +3833,10 @@
     "career_starts": 37,
     "usual_starter": "00-0039910",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0113,
    "frozen": false,
    "available": true,
@@ -3857,7 +3857,7 @@
     "career_starts": 112,
     "usual_starter": "00-0036355",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "KC",
@@ -3869,10 +3869,10 @@
     "career_starts": 162,
     "usual_starter": "00-0033873",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0954,
    "frozen": false,
    "available": true,
@@ -3893,7 +3893,7 @@
     "career_starts": 14,
     "usual_starter": "00-0040014",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "BUF",
@@ -3905,14 +3905,14 @@
     "career_starts": 154,
     "usual_starter": "00-0034857",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.1515,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.096516,
    "p_v2": 0.122996
   },
@@ -3929,7 +3929,7 @@
     "career_starts": 12,
     "usual_starter": "00-0040668",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "IND",
@@ -3941,14 +3941,14 @@
     "career_starts": 14,
     "usual_starter": "00-0039164",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0421,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.711362,
    "p_v2": 0.665539
   },
@@ -3965,7 +3965,7 @@
     "career_starts": 137,
     "usual_starter": "00-0034855",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "LA",
@@ -3977,14 +3977,14 @@
     "career_starts": 267,
     "usual_starter": "00-0026498",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.01,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.437072,
    "p_v2": 0.447677
   },
@@ -4001,7 +4001,7 @@
     "career_starts": 0,
     "usual_starter": "00-0030565",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "MIN",
@@ -4013,14 +4013,14 @@
     "career_starts": 187,
     "usual_starter": "00-0029604",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0567,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.482948,
    "p_v2": 0.533278
   },
@@ -4037,7 +4037,7 @@
     "career_starts": 96,
     "usual_starter": "00-0027973",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "NO",
@@ -4049,14 +4049,14 @@
     "career_starts": 16,
     "usual_starter": "00-0039376",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0506,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.457655,
    "p_v2": 0.49748
   },
@@ -4073,7 +4073,7 @@
     "career_starts": 160,
     "usual_starter": "00-0033077",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "NYG",
@@ -4085,14 +4085,14 @@
     "career_starts": 19,
     "usual_starter": "00-0039923",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.1599,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.494788,
    "p_v2": 0.579787
   },
@@ -4109,7 +4109,7 @@
     "career_starts": 32,
     "usual_starter": "00-0040676",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "PIT",
@@ -4121,14 +4121,14 @@
     "career_starts": 1,
     "usual_starter": "00-0034771",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0019,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.349152,
    "p_v2": 0.387605
   },
@@ -4145,7 +4145,7 @@
     "career_starts": 57,
     "usual_starter": "00-0039150",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "SEA",
@@ -4157,14 +4157,14 @@
     "career_starts": 104,
     "usual_starter": "00-0034869",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0511,
    "frozen": false,
-   "available": false,
-   "reason": "depth chart is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.423948,
    "p_v2": 0.423848
   },
@@ -4181,7 +4181,7 @@
     "career_starts": 0,
     "usual_starter": "00-0039577",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "LV",
@@ -4193,14 +4193,14 @@
     "career_starts": 6,
     "usual_starter": "00-0041562",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0991,
    "frozen": false,
-   "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.468442,
    "p_v2": 0.405676
   },
@@ -4217,7 +4217,7 @@
     "career_starts": 48,
     "usual_starter": "00-0039918",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "DET",
@@ -4229,14 +4229,14 @@
     "career_starts": 175,
     "usual_starter": "00-0033106",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.1244,
    "frozen": false,
-   "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.594076,
    "p_v2": 0.529346
   },
@@ -4253,7 +4253,7 @@
     "career_starts": 67,
     "usual_starter": "00-0037834",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "PHI",
@@ -4265,14 +4265,14 @@
     "career_starts": 4,
     "usual_starter": "00-0039398",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.2331,
    "frozen": false,
-   "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.875923,
    "p_v2": 0.894867
   },
@@ -4289,7 +4289,7 @@
     "career_starts": 15,
     "usual_starter": "00-0038476",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "DEN",
@@ -4301,14 +4301,14 @@
     "career_starts": 51,
     "usual_starter": "00-0039732",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.1171,
    "frozen": false,
-   "available": false,
-   "reason": "injury report is more than 4 days older than kickoff",
+   "available": true,
+   "reason": null,
    "p_v1": 0.433584,
    "p_v2": 0.411524
   },
@@ -4325,7 +4325,7 @@
     "career_starts": 67,
     "usual_starter": "00-0036264",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "HOU",
@@ -4337,10 +4337,10 @@
     "career_starts": 66,
     "usual_starter": "00-0039163",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
-   "report_as_of": "2026-12-30T20:31:07.121964+00:00",
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "report_as_of": "2026-12-31T20:46:17.114711+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.1236,
    "frozen": false,
    "available": false,
@@ -4361,7 +4361,7 @@
     "career_starts": 58,
     "usual_starter": "00-0039150",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "ATL",
@@ -4373,10 +4373,10 @@
     "career_starts": 97,
     "usual_starter": "00-0035710",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0288,
    "frozen": false,
    "available": false,
@@ -4397,7 +4397,7 @@
     "career_starts": 188,
     "usual_starter": "00-0029604",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "CHI",
@@ -4409,10 +4409,10 @@
     "career_starts": 49,
     "usual_starter": "00-0039918",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0086,
    "frozen": false,
    "available": false,
@@ -4428,12 +4428,12 @@
     "qb_id": "00-0036442",
     "name": "Joe Burrow",
     "status": null,
-    "rating": 0.1501,
+    "rating": 0.15,
     "plays_prior": 1641,
     "career_starts": 100,
     "usual_starter": "00-0036442",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "CLE",
@@ -4445,16 +4445,16 @@
     "career_starts": 13,
     "usual_starter": "00-0040668",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
-   "qb_rating_diff": 0.2121,
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
+   "qb_rating_diff": 0.212,
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
    "p_v1": 0.638302,
-   "p_v2": 0.738832
+   "p_v2": 0.738791
   },
   "2026_18_DAL_WAS": {
    "week": 18,
@@ -4469,7 +4469,7 @@
     "career_starts": 38,
     "usual_starter": "00-0039910",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "DAL",
@@ -4481,10 +4481,10 @@
     "career_starts": 161,
     "usual_starter": "00-0033077",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0172,
    "frozen": false,
    "available": false,
@@ -4505,7 +4505,7 @@
     "career_starts": 68,
     "usual_starter": "00-0036264",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "DET",
@@ -4517,10 +4517,10 @@
     "career_starts": 176,
     "usual_starter": "00-0033106",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0034,
    "frozen": false,
    "available": false,
@@ -4541,7 +4541,7 @@
     "career_starts": 15,
     "usual_starter": "00-0039164",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "JAX",
@@ -4553,10 +4553,10 @@
     "career_starts": 96,
     "usual_starter": "00-0036971",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.1076,
    "frozen": false,
    "available": false,
@@ -4577,7 +4577,7 @@
     "career_starts": 52,
     "usual_starter": "00-0039732",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "LAC",
@@ -4589,10 +4589,10 @@
     "career_starts": 113,
     "usual_starter": "00-0036355",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0389,
    "frozen": false,
    "available": false,
@@ -4613,7 +4613,7 @@
     "career_starts": 163,
     "usual_starter": "00-0033873",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "LV",
@@ -4625,10 +4625,10 @@
     "career_starts": 7,
     "usual_starter": "00-0041562",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.113,
    "frozen": false,
    "available": false,
@@ -4649,7 +4649,7 @@
     "career_starts": 43,
     "usual_starter": "00-0038476",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "MIA",
@@ -4661,10 +4661,10 @@
     "career_starts": 8,
     "usual_starter": "00-0040014",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.1977,
    "frozen": false,
    "available": false,
@@ -4685,7 +4685,7 @@
     "career_starts": 155,
     "usual_starter": "00-0034857",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "NYJ",
@@ -4697,10 +4697,10 @@
     "career_starts": 115,
     "usual_starter": "00-0030565",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.2283,
    "frozen": false,
    "available": false,
@@ -4721,7 +4721,7 @@
     "career_starts": 20,
     "usual_starter": "00-0039923",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "PHI",
@@ -4733,10 +4733,10 @@
     "career_starts": 4,
     "usual_starter": "00-0039398",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0021,
    "frozen": false,
    "available": false,
@@ -4757,7 +4757,7 @@
     "career_starts": 79,
     "usual_starter": "00-0033119",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "PIT",
@@ -4769,10 +4769,10 @@
     "career_starts": 0,
     "usual_starter": "00-0040203",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.0552,
    "frozen": false,
    "available": false,
@@ -4793,7 +4793,7 @@
     "career_starts": 268,
     "usual_starter": "00-0026498",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "SEA",
@@ -4805,10 +4805,10 @@
     "career_starts": 105,
     "usual_starter": "00-0034869",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0214,
    "frozen": false,
    "available": false,
@@ -4829,7 +4829,7 @@
     "career_starts": 0,
     "usual_starter": "00-0039577",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "SF",
@@ -4841,10 +4841,10 @@
     "career_starts": 68,
     "usual_starter": "00-0037834",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": -0.2798,
    "frozen": false,
    "available": false,
@@ -4857,15 +4857,15 @@
    "kickoff": "2027-01-10T18:00:00+00:00",
    "home": {
     "team": "NO",
-    "qb_id": "00-0040743",
-    "name": "Tyler Shough",
+    "qb_id": "00-0039376",
+    "name": "Spencer Rattler",
     "status": null,
-    "rating": 0.012,
-    "plays_prior": 904,
-    "career_starts": 20,
+    "rating": -0.0628,
+    "plays_prior": 723,
+    "career_starts": 17,
     "usual_starter": "00-0039376",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "TB",
@@ -4877,16 +4877,16 @@
     "career_starts": 138,
     "usual_starter": "00-0034855",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
-   "qb_rating_diff": -0.0671,
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
+   "qb_rating_diff": -0.1419,
    "frozen": false,
    "available": false,
    "reason": "no injury report yet",
    "p_v1": 0.505279,
-   "p_v2": 0.496849
+   "p_v2": 0.457185
   },
   "2026_18_TEN_HOU": {
    "week": 18,
@@ -4901,7 +4901,7 @@
     "career_starts": 67,
     "usual_starter": "00-0039163",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "away": {
     "team": "TEN",
@@ -4913,10 +4913,10 @@
     "career_starts": 33,
     "usual_starter": "00-0040676",
     "replaces": null,
-    "depth_as_of": "2026-12-30T17:01:10+00:00"
+    "depth_as_of": "2026-12-31T17:01:04+00:00"
    },
    "report_as_of": null,
-   "depth_as_of": "2026-12-30T17:01:10+00:00",
+   "depth_as_of": "2026-12-31T17:01:04+00:00",
    "qb_rating_diff": 0.0953,
    "frozen": false,
    "available": false,
